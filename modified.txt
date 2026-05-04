@@ -1,0 +1,5 @@
+This is a secure configuration file.
+User: admin
+Password: 12345
+Access Level: HIGH
+System: Production Server
