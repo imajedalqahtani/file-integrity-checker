@@ -1,7 +1,7 @@
-import hashlib  # Used for cryptographic hashing (MD5, SHA256)
+import hashlib  # used for cryptographic hashing (MD5, SHA256)
 
 
-# Function to calculate file hash
+# function to calculate file hash
 def get_hash(file_path, algorithm="sha256"):
 
     # create hash object using selected algorithm
@@ -10,7 +10,7 @@ def get_hash(file_path, algorithm="sha256"):
     # open file in binary mode (important for hashing accuracy)
     with open(file_path, "rb") as file:
 
-        # Read file in chunks (efficient for large files)
+        # read file in chunks (efficient for large files)
         while chunk := file.read(4096):
 
             # add chunk to hash calculation
@@ -39,9 +39,9 @@ def check_integrity(original_file, new_file):
         print("\nWARNING: File has been MODIFIED!")
 
 
-# Ask user for file inputs
+# ask user for file inputs
 file1 = input("Original file: ")
 file2 = input("File to check: ")
 
-# Run integrity check
+# run integrity check
 check_integrity(file1, file2)
